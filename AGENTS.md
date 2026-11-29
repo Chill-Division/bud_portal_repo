@@ -92,10 +92,15 @@ database on every request.
   `fetch()` that saves something the same check (`budWhenReachable()`).
 - Nothing loads from the internet. Pico, Inter and Chart.js are served by
   the app (with their licences beside them).
-- The app image runs PHP 8.3 with only pdo, pdo_sqlite, session, simplexml
-  and zip (see `bud_addon/Dockerfile`). Functions from other extensions,
-  such as `mb_strtolower()` or `ctype_digit()`, work on a dev PC but crash in
-  production.
+- The app image takes PHP 8.4 if its Alpine has it, then 8.3, then 8.5
+  (`PHP_VERSIONS` in `bud_addon/Dockerfile`), because Alpine drops older PHP
+  and a Dockerfile that asks for one version stops building. So code has to
+  run on all three without warnings or deprecations, and nothing in the
+  image may name a PHP version (no `php83`, `/etc/php83` or `php-fpm83`).
+  PHP-FPM is `/usr/local/sbin/php-fpm` with `/etc/bud/php-fpm.conf`.
+- The image loads only pdo, pdo_sqlite, session, simplexml and zip on top of
+  PHP's core. Functions from other extensions, such as `mb_strtolower()` or
+  `ctype_digit()`, work on a dev PC but crash in production.
 
 ## 4. The look
 
