@@ -117,6 +117,10 @@ Chill Division brand guide's buttons, type and colours.
   undone. Pop-ups are `<dialog class="bud-modal">`, tables sit in
   `.table-wrap`, and wide tables get `wide-table` so values stay on one line
   on a phone.
+- Danger and warning use the brand guide's supporting colours: #B42318 and
+  #B4541A, and on dark #F4978E and #D9773A. A danger callout has Danger soft
+  #FDF3F2 behind it with a #F0C9C4 border, a warning callout only colours
+  its edge, and danger buttons are #B42318 with white text in both themes.
 - Line icons from Lucide (`includes/icons.php`). No emoji.
 - Charts use the brand's chart colours, chart green #2F7D4F, blue #3B6FB6 and
   orange #C05600, in that order, three series at most (the rest go into
