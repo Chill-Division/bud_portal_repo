@@ -1,15 +1,10 @@
 # Changelog
-## [1.1.3] - 2026-12-01
-A small update to the colours of warnings and errors.
+## [1.1.2] - 2026-12-01
+A small update to the colours of warnings and errors, and to the software BUD runs on.
 
 ### Minor bug fixes and reliability improvements
 - Updated warning and error colours to match the Chill Division brand guide across both dark and light themes.
 - Fixed low stock items not always being highlighted on the Stock page.
-
-## [1.1.2] - 2026-11-30
-A small update behind the scenes. Nothing changes in how BUD works.
-
-### Minor bug fixes and reliability improvements
 - Updated BUD to run on newer versions of PHP, so it keeps installing and updating smoothly as Home Assistant moves to newer system software.
 
 ## [1.1.1] - 2026-11-27
